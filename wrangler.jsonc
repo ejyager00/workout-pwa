@@ -106,13 +106,6 @@
 					"binding": "SESSIONS",
 					"id": "e38188cef94e48afb94fe0413df6ac5f"
 				}
-			],
-			"routes": [
-				{
-					"pattern": "lifts.yager.me",
-					"zone_name": "yager.me",
-					"custom_domain": true
-				}
 			]
 		}
 	}
